@@ -69,12 +69,20 @@ Ce projet démontre la maîtrise de nombreuses techniques SQL professionnelles :
 ## 📂 **Structure du projet**
 
 ```
-Covid-Data-Exploration/
- ├── CovidDeaths.csv
- ├── CovidVaccinations.csv
- ├── covid_data_exploration.sql   # fichier SQL principal (ton code)
- ├── README.md
- └── ressources/                  # éventuellement, données supplémentaires
+covid-sql-exploration/
+├── CovidDataExploration.ipynb
+├── CovidDataExploration.pdf
+├── LICENSE.md
+├── README.md
+├── data/
+│   ├── CovidDeaths.csv
+│   └── CovidVaccinations.csv
+├── sql/
+│   └── covid_data_exploration_queries.sql
+└── streamlit/
+    ├── app.py
+    └── requirements.txt
+
 ```
 
 
